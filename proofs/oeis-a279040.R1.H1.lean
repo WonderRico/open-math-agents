@@ -6,7 +6,6 @@ import Mathlib
 
 open OMA.S_oeis_a279040
 
-set_option maxHeartbeats 0 in
 theorem OMA.solution : OMA.R_oeis_a279040_R1.H1 := by
   show T 503222
   refine ⟨251611, 523, by norm_num, ⟨⟨by norm_num, by norm_num⟩, ?_⟩, by norm_num⟩
